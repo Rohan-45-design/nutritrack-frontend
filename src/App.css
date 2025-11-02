@@ -1,0 +1,592 @@
+/* NutriTrack Pro - Custom CSS Styles */
+
+/* ==============================================
+   BASE STYLES
+   ============================================== */
+
+   .App {
+    min-height: 100vh;
+    background-color: #f8f9fa;
+  }
+  
+  /* ==============================================
+     TYPOGRAPHY
+     ============================================== */
+  
+  .display-6 {
+    font-weight: 600;
+    color: #495057;
+  }
+  
+  .lead {
+    font-size: 1.1rem;
+    font-weight: 400;
+  }
+  
+  .text-muted {
+    color: #6c757d !important;
+  }
+  
+  /* ==============================================
+     BUTTONS
+     ============================================== */
+  
+  .btn {
+    border-radius: 8px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+  }
+  
+  .btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  }
+  
+  .btn-primary {
+    background: linear-gradient(135deg, #007bff, #0056b3);
+    border: none;
+  }
+  
+  .btn-success {
+    background: linear-gradient(135deg, #28a745, #1e7e34);
+    border: none;
+  }
+  
+  .btn-warning {
+    background: linear-gradient(135deg, #ffc107, #e0a800);
+    border: none;
+  }
+  
+  .btn-danger {
+    background: linear-gradient(135deg, #dc3545, #bd2130);
+    border: none;
+  }
+  
+  /* ==============================================
+     CARDS
+     ============================================== */
+  
+  .card {
+    border-radius: 12px;
+    border: 1px solid #e9ecef;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    transition: all 0.3s ease;
+    margin-bottom: 1rem;
+  }
+  
+  .card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+  }
+  
+  .card-header {
+    background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+    border-bottom: 1px solid #dee2e6;
+    border-radius: 12px 12px 0 0 !important;
+    padding: 1rem 1.25rem;
+  }
+  
+  .card-body {
+    padding: 1.5rem;
+  }
+  
+  .card-footer {
+    background-color: #f8f9fa;
+    border-top: 1px solid #dee2e6;
+    border-radius: 0 0 12px 12px;
+    padding: 0.75rem 1.25rem;
+  }
+  
+  /* ==============================================
+     PROGRESS BARS
+     ============================================== */
+  
+  .progress {
+    height: 8px;
+    border-radius: 10px;
+    background-color: #e9ecef;
+    overflow: hidden;
+  }
+  
+  .progress-bar {
+    border-radius: 10px;
+    transition: width 0.6s ease;
+  }
+  
+  /* Large progress bars for dashboard */
+  .progress-lg {
+    height: 12px;
+  }
+  
+  /* ==============================================
+     NAVIGATION
+     ============================================== */
+  
+  .navbar {
+    padding: 1rem 0;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  }
+  
+  .navbar-brand {
+    font-size: 1.5rem;
+    font-weight: 700;
+  }
+  
+  .nav-link {
+    font-weight: 500;
+    transition: color 0.3s ease;
+  }
+  
+  .nav-link:hover {
+    color: #fff !important;
+  }
+  
+  /* ==============================================
+     FORMS
+     ============================================== */
+  
+  .form-control, .form-select {
+    border-radius: 8px;
+    border: 2px solid #e9ecef;
+    padding: 0.75rem 1rem;
+    font-size: 0.95rem;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  .form-control:focus, .form-select:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 0 0.2rem rgba(0,123,255,0.25);
+  }
+  
+  .form-label {
+    font-weight: 600;
+    color: #495057;
+    margin-bottom: 0.5rem;
+  }
+  
+  /* ==============================================
+     MODALS
+     ============================================== */
+  
+  .modal-content {
+    border-radius: 16px;
+    border: none;
+    box-shadow: 0 16px 32px rgba(0,0,0,0.2);
+  }
+  
+  .modal-header {
+    border-bottom: 1px solid #e9ecef;
+    border-radius: 16px 16px 0 0;
+    padding: 1.5rem;
+  }
+  
+  .modal-body {
+    padding: 2rem 1.5rem;
+  }
+  
+  .modal-footer {
+    border-top: 1px solid #e9ecef;
+    border-radius: 0 0 16px 16px;
+    padding: 1.5rem;
+  }
+  
+  /* ==============================================
+     BADGES
+     ============================================== */
+  
+  .badge {
+    font-weight: 500;
+    font-size: 0.75rem;
+    padding: 0.5em 0.75em;
+    border-radius: 6px;
+  }
+  
+  /* ==============================================
+     LIST GROUPS
+     ============================================== */
+  
+  .list-group-item {
+    border-radius: 8px;
+    border: 1px solid #e9ecef;
+    margin-bottom: 0.5rem;
+    transition: all 0.3s ease;
+  }
+  
+  .list-group-item:hover {
+    background-color: #f8f9fa;
+    transform: translateX(4px);
+  }
+  
+  .list-group-item-action:hover {
+    background-color: #f1f3f4;
+  }
+  
+  /* ==============================================
+     ALERTS
+     ============================================== */
+  
+  .alert {
+    border-radius: 10px;
+    border: none;
+    padding: 1rem 1.25rem;
+  }
+  
+  .alert-info {
+    background: linear-gradient(135deg, #d1ecf1, #bee5eb);
+    color: #0c5460;
+  }
+  
+  .alert-warning {
+    background: linear-gradient(135deg, #fff3cd, #ffeaa7);
+    color: #856404;
+  }
+  
+  .alert-success {
+    background: linear-gradient(135deg, #d4edda, #c3e6cb);
+    color: #155724;
+  }
+  
+  .alert-danger {
+    background: linear-gradient(135deg, #f8d7da, #f5c6cb);
+    color: #721c24;
+  }
+  
+  /* ==============================================
+     TABLES
+     ============================================== */
+  
+  .table {
+    border-radius: 8px;
+    overflow: hidden;
+  }
+  
+  .table thead th {
+    border-bottom: 2px solid #dee2e6;
+    font-weight: 600;
+    color: #495057;
+    background-color: #f8f9fa;
+  }
+  
+  .table-sm th,
+  .table-sm td {
+    padding: 0.5rem;
+  }
+  
+  /* ==============================================
+     DASHBOARD SPECIFIC STYLES
+     ============================================== */
+  
+  .dashboard-card {
+    background: linear-gradient(135deg, #fff, #f8f9fa);
+    border: 2px solid #e9ecef;
+  }
+  
+  .dashboard-card:hover {
+    border-color: #007bff;
+  }
+  
+  .metric-card {
+    text-align: center;
+    padding: 2rem 1rem;
+  }
+  
+  .metric-value {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+  }
+  
+  .metric-label {
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: #6c757d;
+  }
+  
+  /* ==============================================
+     MEAL TRACKER STYLES
+     ============================================== */
+  
+  .meal-card {
+    border-left: 4px solid #007bff;
+    margin-bottom: 1rem;
+  }
+  
+  .meal-card.breakfast {
+    border-left-color: #ffc107;
+  }
+  
+  .meal-card.lunch {
+    border-left-color: #28a745;
+  }
+  
+  .meal-card.dinner {
+    border-left-color: #dc3545;
+  }
+  
+  .meal-card.snack {
+    border-left-color: #6f42c1;
+  }
+  
+  /* ==============================================
+     WORKOUT TRACKER STYLES
+     ============================================== */
+  
+  .workout-card {
+    border-left: 4px solid #28a745;
+  }
+  
+  .exercise-item {
+    background-color: #f8f9fa;
+    border-radius: 8px;
+    padding: 1rem;
+    margin-bottom: 0.5rem;
+  }
+  
+  /* ==============================================
+     GOAL TRACKER STYLES
+     ============================================== */
+  
+  .goal-card {
+    position: relative;
+    overflow: hidden;
+  }
+  
+  .goal-progress-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 4px;
+    background: linear-gradient(90deg, #007bff, #28a745);
+    transition: width 0.6s ease;
+  }
+  
+  /* ==============================================
+     PROFILE STYLES
+     ============================================== */
+  
+  .profile-header {
+    background: linear-gradient(135deg, #007bff, #0056b3);
+    color: white;
+  }
+  
+  .profile-avatar {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 3rem;
+    margin: 0 auto;
+  }
+  
+  /* ==============================================
+     LOADING STATES
+     ============================================== */
+  
+  .loading-spinner {
+    text-align: center;
+    padding: 3rem;
+  }
+  
+  .spinner-border-sm {
+    width: 1rem;
+    height: 1rem;
+  }
+  
+  /* ==============================================
+     ANIMATIONS
+     ============================================== */
+  
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  .fade-in {
+    animation: fadeIn 0.6s ease-out;
+  }
+  
+  @keyframes slideInRight {
+    from {
+      opacity: 0;
+      transform: translateX(30px);
+    }
+    to {
+      opacity: 1;
+      transform: translateX(0);
+    }
+  }
+  
+  .slide-in-right {
+    animation: slideInRight 0.5s ease-out;
+  }
+  
+  /* ==============================================
+     RESPONSIVE DESIGN
+     ============================================== */
+  
+  @media (max-width: 768px) {
+    .card-body {
+      padding: 1rem;
+    }
+    
+    .modal-body {
+      padding: 1rem;
+    }
+    
+    .display-6 {
+      font-size: 2rem;
+    }
+    
+    .metric-value {
+      font-size: 2rem;
+    }
+    
+    .btn {
+      width: 100%;
+      margin-bottom: 0.5rem;
+    }
+    
+    .btn-group .btn {
+      width: auto;
+      margin-bottom: 0;
+    }
+  }
+  
+  @media (max-width: 576px) {
+    .container {
+      padding: 0 1rem;
+    }
+    
+    .card {
+      margin-bottom: 1rem;
+    }
+    
+    .modal-dialog {
+      margin: 1rem;
+    }
+  }
+  
+  /* ==============================================
+     UTILITY CLASSES
+     ============================================== */
+  
+  .text-orange {
+    color: #fd7e14 !important;
+  }
+  
+  .bg-orange {
+    background-color: #fd7e14 !important;
+  }
+  
+  .border-orange {
+    border-color: #fd7e14 !important;
+  }
+  
+  .shadow-sm {
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05) !important;
+  }
+  
+  .shadow-md {
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1) !important;
+  }
+  
+  .shadow-lg {
+    box-shadow: 0 8px 16px rgba(0,0,0,0.15) !important;
+  }
+  
+  .rounded-lg {
+    border-radius: 12px !important;
+  }
+  
+  .rounded-xl {
+    border-radius: 16px !important;
+  }
+  
+  /* ==============================================
+     PRINT STYLES
+     ============================================== */
+  
+  @media print {
+    .navbar,
+    .modal,
+    .btn,
+    .alert {
+      display: none !important;
+    }
+    
+    .card {
+      border: 1px solid #000 !important;
+      box-shadow: none !important;
+    }
+    
+    body {
+      background: white !important;
+    }
+  }
+  
+  /* ==============================================
+     DARK MODE SUPPORT (Future Enhancement)
+     ============================================== */
+  
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bs-body-bg: #212529;
+      --bs-body-color: #fff;
+    }
+  }
+  
+  /* ==============================================
+     ACCESSIBILITY
+     ============================================== */
+  
+  .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+  }
+  
+  /* Focus states for better accessibility */
+  .btn:focus,
+  .form-control:focus,
+  .form-select:focus {
+    outline: 2px solid #007bff;
+    outline-offset: 2px;
+  }
+  
+  /* High contrast mode support */
+  @media (prefers-contrast: high) {
+    .card {
+      border: 2px solid #000;
+    }
+    
+    .btn {
+      border: 2px solid #000;
+    }
+  }
+  
+  /* Reduced motion support */
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+  
